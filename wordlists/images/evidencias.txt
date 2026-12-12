@@ -1,1 +1,0 @@
-Prints das telas do laboratório.
